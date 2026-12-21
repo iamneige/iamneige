@@ -38,6 +38,7 @@ More experiments and ideas are on the way.
 - Swift & SwiftUI
 - Git & GitHub
 - iOS development
+- Cybersecurity fundamentals
 - Product thinking and UX
 - AI-assisted software development
 
@@ -49,13 +50,15 @@ I'm interested in the space between having an idea and making it real.
 
 I care about thoughtful interfaces, useful products, good experiences and the details that make software feel human.
 
+I'm also curious about how technology works beneath the surface, from building software to understanding security and protecting digital systems.
+
 I'm here to learn, experiment, build and contribute along the way.
 
 ---
 
 ### Find me elsewhere
 
-[Portfolio](YOUR_PORTFOLIO_URL) · [LinkedIn](YOUR_LINKEDIN_URL) · [Medium](https://medium.com/@iamneige) · [Behance](YOUR_BEHANCE_URL)
+[Portfolio](YOUR_PORTFOLIO_URL) · [LinkedIn](YOUR_LINKEDIN_URL) · [Medium](https://medium.com/@iamneige) · [Behance](YOUR_BEHANCE_URL) · [Twitter](YOUR_Twitter_URL)
 
 ---
 
