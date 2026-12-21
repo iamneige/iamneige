@@ -55,7 +55,7 @@ I'm here to learn, experiment, build and contribute along the way.
 
 ### Find me elsewhere
 
-[Portfolio](YOUR_PORTFOLIO_URL) · [LinkedIn](YOUR_LINKEDIN_URL) · [Medium](YOUR_MEDIUM_URL) · [Behance](YOUR_BEHANCE_URL)
+[Portfolio](YOUR_PORTFOLIO_URL) · [LinkedIn](YOUR_LINKEDIN_URL) · [Medium](https://medium.com/@iamneige) · [Behance](YOUR_BEHANCE_URL)
 
 ---
 
