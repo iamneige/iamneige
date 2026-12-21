@@ -58,7 +58,7 @@ I'm here to learn, experiment, build and contribute along the way.
 
 ### Find me elsewhere
 
-[Portfolio](YOUR_PORTFOLIO_URL) · [LinkedIn](YOUR_LINKEDIN_URL) · [Medium](https://medium.com/@iamneige) · [Behance](YOUR_BEHANCE_URL) · [Twitter](YOUR_Twitter_URL)
+[Portfolio](YOUR_PORTFOLIO_URL) · [LinkedIn](https://www.linkedin.com/in/clavensky-d-9735623ab?lipi=urn%3Ali%3Apage%3Ad_flagship3_messaging_conversation_detail%3BJSoTjV2kQuqQ2bgzQjeJkg%3D%3D) · [Medium](https://medium.com/@iamneige) · [Behance](YOUR_BEHANCE_URL) · [Twitter](YOUR_Twitter_URL)
 
 ---
 
